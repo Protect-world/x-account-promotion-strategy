@@ -1,0 +1,43 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/dm-sans/index.css';
+:root{font-family:'DM Sans Variable',sans-serif;color:#14211c;background:#f8faf7;font-synthesis:none}
+.page{position:relative;isolation:isolate;padding:0 5%;background:radial-gradient(ellipse at center,#e2f6eab0,transparent 68%)}
+.page:before{content:'';position:absolute;inset:0;background:radial-gradient(#67887532 .85px,transparent 1px) center/19px 19px;mask-image:linear-gradient(transparent,#000 25%,#000 75%,transparent);z-index:-1}
+header{height:94px;width:100%;max-width:1320px;margin:auto auto 0;margin-top:0}
+.brand{font-size:21px;letter-spacing:-1px;font-weight:780;color:#111c17}
+.profile{font-size:14px;font-weight:650;letter-spacing:-.25px;border-radius:30px;border:1px solid #d6ded8;background:#ffffffbd;padding:10px 16px;box-shadow:0 2px 3px #16372108}
+.profile:hover,.field button:hover,.confirm:hover:not(:disabled){background:#e7f5ec}
+main{padding-top:clamp(20px,5vh,78px)}
+h1{font-size:clamp(46px,5vw,76px);font-weight:720;line-height:1.12;letter-spacing:-.066em;text-align:center}
+h1 em{position:relative;display:inline-block;font-family:Georgia,'Times New Roman',serif;font-weight:normal;color:#10804c;letter-spacing:-.06em;font-size:1.06em;margin-left:.04em}
+h1 svg{width:.49em;position:absolute;top:-.05em;right:-.53em}
+.sub{text-align:center;font-size:18px;letter-spacing:-.35px;color:#596760;margin:13px 0 34px}
+.card{max-width:560px;background:white;border-radius:25px;overflow:hidden;box-shadow:0 16px 45px -15px #22443027,0 3px 6px #25462d09,0 0 0 1px #193b2519}
+.art{position:relative}
+.art img{width:100%;display:block;min-height:128px;object-fit:cover}
+.art span{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:#fff;color:#128452;padding:20px;border-radius:50%;box-shadow:0 0 0 6px #ffffff60}
+.body{padding:29px 34px 34px}
+.progress{font-weight:800;color:#128250;letter-spacing:1.25px;font-size:12px;text-transform:uppercase;margin-bottom:12px}
+.progress i{height:6px;width:36px;border-radius:10px;background:#e6ece8}
+.progress .done{background:#17a365}
+h2{font-weight:740;font-size:30px;line-height:1.25;letter-spacing:-1.25px}
+.body p{font-size:16px;margin-top:6px;letter-spacing:-.33px;color:#5b665f}
+.body p a{color:#098252;font-weight:700}
+.body p a:hover,footer a:hover{text-decoration:underline}
+.field{border:1.5px solid #d8dfda;display:flex;align-items:center;gap:11px;border-radius:12px;height:56px;padding:0 10px 0 15px;color:#829088;margin-top:24px;background:#fbfcfb;box-shadow:0 1px 2px #182e2110}
+.field:focus-within{border-color:#11925a;box-shadow:0 0 0 3px #11925a17}
+.field.bad{border-color:#c14545}
+input{flex:1;min-width:0;font-size:15px;letter-spacing:-.2px;color:#14211c;outline:none}
+input::placeholder{color:#8b968f}
+button{cursor:pointer}
+.field button,.confirm{display:flex;align-items:center;justify-content:center;gap:6px;border:1px solid #dae1dc;color:#36443d;background:white;font-size:13px;font-weight:650;padding:7px 10px;border-radius:8px;box-shadow:0 1px 2px #14211c09}
+.primary{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;font-size:17px;font-weight:700;color:white;background:#108550;height:54px;border-radius:12px;margin-top:17px;box-shadow:inset 0 -2px 0 #00412633,0 2px 4px #082d1811;transition:background .2s}
+.primary:hover{background:#096d41}
+.confirm{width:100%;margin-top:12px;min-height:44px;font-size:14px}
+.confirm:disabled{opacity:.55;cursor:not-allowed}
+small{display:block;margin-top:8px;color:#b53737}
+footer{text-align:center;font-size:13px;color:#77827b;padding:32px 0 34px}
+footer a{color:#53635a;font-weight:650}footer b{padding:0 7px}
+@media(max-height:820px) and (min-width:641px){header{height:76px}main{padding-top:10px}.sub{margin:8px 0 23px}.body{padding:23px 30px 28px}footer{padding:24px 0}}
+@media(max-width:640px){header{height:74px}.brand{font-size:16px;gap:4px;letter-spacing:-.75px}.brand svg{width:27px}.profile{padding:8px 10px;font-size:12px;gap:5px}.profile svg:last-child{display:none}main{padding-top:5vh}h1{font-size:9.6vw}.sub{font-size:14px;margin:12px 0 26px}.card{border-radius:19px}.body{padding:23px 20px 24px}h2{font-size:26px}.body p{font-size:15px}.progress i{width:26px}.field{gap:7px;padding-left:10px;margin-top:20px}input{font-size:16px}.field button{padding:7px}.primary{height:50px;margin-top:14px}footer{font-size:11px}footer b{padding:0 3px}}
+@media(max-width:355px){.profile svg{display:none}.brand{font-size:14px}.body{padding:19px 15px}.field button svg{display:none}}
